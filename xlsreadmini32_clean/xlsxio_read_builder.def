@@ -1,0 +1,26 @@
+LIBRARY libxlsxio_read.dll
+
+EXPORTS
+  _xlsxioread_close = xlsxioread_close
+  _xlsxioread_free = xlsxioread_free
+  _xlsxioread_get_version = xlsxioread_get_version
+  _xlsxioread_get_version_string = xlsxioread_get_version_string
+  _xlsxioread_list_sheets = xlsxioread_list_sheets
+  _xlsxioread_open = xlsxioread_open
+  _xlsxioread_open_filehandle = xlsxioread_open_filehandle
+  _xlsxioread_open_memory = xlsxioread_open_memory
+  _xlsxioread_process = xlsxioread_process
+  _xlsxioread_sheet_close = xlsxioread_sheet_close
+  _xlsxioread_sheet_flags = xlsxioread_sheet_flags
+  _xlsxioread_sheet_last_column_index = xlsxioread_sheet_last_column_index
+  _xlsxioread_sheet_last_row_index = xlsxioread_sheet_last_row_index
+  _xlsxioread_sheet_next_cell = xlsxioread_sheet_next_cell
+  _xlsxioread_sheet_next_cell_datetime = xlsxioread_sheet_next_cell_datetime
+  _xlsxioread_sheet_next_cell_float = xlsxioread_sheet_next_cell_float
+  _xlsxioread_sheet_next_cell_int = xlsxioread_sheet_next_cell_int
+  _xlsxioread_sheet_next_cell_string = xlsxioread_sheet_next_cell_string
+  _xlsxioread_sheet_next_row = xlsxioread_sheet_next_row
+  _xlsxioread_sheet_open = xlsxioread_sheet_open
+  _xlsxioread_sheetlist_close = xlsxioread_sheetlist_close
+  _xlsxioread_sheetlist_next = xlsxioread_sheetlist_next
+  _xlsxioread_sheetlist_open = xlsxioread_sheetlist_open
